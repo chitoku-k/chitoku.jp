@@ -12398,7 +12398,7 @@ __metadata:
     react-bootstrap: "npm:^2.10.10"
     react-dom: "npm:^19.3.1"
     react-instantsearch: "npm:^7.55.1"
-    react-intl: "npm:^12.2.2"
+    react-intl: "npm:^12.2.3"
     react-refresh: "npm:^0.19.0"
     react-schemaorg: "npm:^2.0.1"
     react-turnstile: "npm:^1.1.5"
@@ -17912,9 +17912,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-intl@npm:^12.2.2":
-  version: 12.2.2
-  resolution: "react-intl@npm:12.2.2"
+"react-intl@npm:^12.2.3":
+  version: 12.2.3
+  resolution: "react-intl@npm:12.2.3"
   dependencies:
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
     "@formatjs/intl": "npm:6.2.1"
@@ -17922,7 +17922,7 @@ __metadata:
   peerDependencies:
     "@types/react": ">=18.0.0"
     react: ">=18.0.0"
-  checksum: 10/17363cdaad8e1a57eb4fadb49612c0ab8b807f2bc90d06b12c05595e3474ec466abff8977c4ea12281af2e8be47e53640c501da1183b466dc712570c35f8ae1c
+  checksum: 10/8fe4bcc02fa38be5d6d349350a3e786d5537e0437e7bb4595af7cf050f7091cce85bc4a6ee0145777abe874eb1b7824607f415f54e5e1af79706ec44c10bdbde
   languageName: node
   linkType: hard
 
