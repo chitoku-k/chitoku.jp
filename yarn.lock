@@ -1963,6 +1963,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@csstools/css-calc@npm:^3.4.4":
+  version: 3.4.4
+  resolution: "@csstools/css-calc@npm:3.4.4"
+  peerDependencies:
+    "@csstools/css-parser-algorithms": ^4.0.3
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10/43fb1959b99cb115ead413dc5bb64016c3d4695b0473d1fd081487208682a23ffc2720cea5475f1ddae0fd06ade443bcd32cd19997a84fd2b0a256c593eb9001
+  languageName: node
+  linkType: hard
+
 "@csstools/css-parser-algorithms@npm:^4.0.0":
   version: 4.0.0
   resolution: "@csstools/css-parser-algorithms@npm:4.0.0"
@@ -1993,7 +2003,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-syntax-patches-for-csstree@npm:^1.1.16":
+"@csstools/css-syntax-patches-for-csstree@npm:^1.1.17":
   version: 1.1.17
   resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.17"
   peerDependencies:
@@ -2019,13 +2029,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/media-query-list-parser@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "@csstools/media-query-list-parser@npm:5.0.2"
+"@csstools/media-query-list-parser@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "@csstools/media-query-list-parser@npm:5.0.3"
   peerDependencies:
-    "@csstools/css-parser-algorithms": ^4.0.2
-    "@csstools/css-tokenizer": ^4.0.2
-  checksum: 10/9b214a27fc0ab45d3b2882e83ff8fe45c8638077877c6cc9841fc51a7096880911a8e88aff0ef3647b68853a00a1d4ce78de53638889cb9843dae6f5c00cbc4a
+    "@csstools/css-parser-algorithms": ^4.0.3
+    "@csstools/css-tokenizer": ^4.0.3
+  checksum: 10/aa8e6193a772c7e2b11976904da7bf141e598d46a979f54b1325cff91e773c078bd815f82354ba8e74f86547bc0b9538e122ca121dcb4d16c08a0835438b656e
   languageName: node
   linkType: hard
 
@@ -12410,8 +12420,8 @@ __metadata:
     schema-dts: "npm:^2.1.0"
     storybook: "npm:^10.6.9"
     style-loader: "npm:^4.0.0"
-    stylelint: "npm:^18.1.0"
-    stylelint-config-recess-order: "npm:^7.10.1"
+    stylelint: "npm:^18.2.0"
+    stylelint-config-recess-order: "npm:^7.10.2"
     stylelint-config-standard-scss: "npm:^18.0.0"
     stylelint-order: "npm:^9.0.0"
     stylelint-scss: "npm:^7.5.0"
@@ -17403,7 +17413,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.33, postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34"
   dependencies:
@@ -20127,13 +20137,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-recess-order@npm:^7.10.1":
-  version: 7.10.1
-  resolution: "stylelint-config-recess-order@npm:7.10.1"
+"stylelint-config-recess-order@npm:^7.10.2":
+  version: 7.10.2
+  resolution: "stylelint-config-recess-order@npm:7.10.2"
   peerDependencies:
     stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
-    stylelint-order: ^7.0.0 || ^8.0.0
-  checksum: 10/4d5c4ed584206ee99a03e2908a360dafcf48c6b91b952761f0be584e1f4cca24a648acaa506b7c6907265f54f984facd6fafee86247432d1cba47ffad012a12b
+    stylelint-order: ^7.0.0 || ^8.0.0 || ^9.0.0
+  checksum: 10/5b6b25e28b68df22bfce00ac8d963993bdb3a11080aa1c106149d39a8b7c77e2a93ace10078886993d3ade1a6ee5125c8e89c625ce25cdea87b9fa804b91eadf
   languageName: node
   linkType: hard
 
@@ -20223,15 +20233,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint@npm:^18.1.0":
-  version: 18.1.0
-  resolution: "stylelint@npm:18.1.0"
+"stylelint@npm:^18.2.0":
+  version: 18.2.0
+  resolution: "stylelint@npm:18.2.0"
   dependencies:
-    "@csstools/css-calc": "npm:^3.4.3"
+    "@csstools/css-calc": "npm:^3.4.4"
     "@csstools/css-parser-algorithms": "npm:^4.0.2"
-    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.16"
+    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.17"
     "@csstools/css-tokenizer": "npm:^4.0.2"
-    "@csstools/media-query-list-parser": "npm:^5.0.2"
+    "@csstools/media-query-list-parser": "npm:^5.0.3"
     "@csstools/selector-resolve-nested": "npm:^4.0.2"
     "@csstools/selector-specificity": "npm:^6.0.1"
     colord: "npm:^2.13.0"
@@ -20240,7 +20250,7 @@ __metadata:
     ignore: "npm:^7.0.14"
     import-meta-resolve: "npm:^4.2.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.33"
+    postcss: "npm:^8.5.34"
     postcss-safe-parser: "npm:^7.1.0"
     postcss-selector-parser: "npm:^7.2.1"
     postcss-value-parser: "npm:^4.2.0"
@@ -20248,7 +20258,7 @@ __metadata:
     write-file-atomic: "npm:^8.0.0"
   bin:
     stylelint: bin/stylelint.mjs
-  checksum: 10/7d9a6b29cd8575a21c18f71a2484dd01a3b7acc0ffa29ad16aca4e1e0ffb640cdee1fdb7d7ec1a3e91093c9b106c9423f3477cb9b39798cd3c820a59c80acdb2
+  checksum: 10/b79524927c02ac51979e84543987127d6989a2f93690bbe04e82375f9c08ff89188132188bd3bb2846dc449169ebceaa7d67ada6045016ac627726108ee13709
   languageName: node
   linkType: hard
 
