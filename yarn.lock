@@ -9640,15 +9640,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-storybook@npm:^11.0.2":
-  version: 11.0.2
-  resolution: "eslint-plugin-storybook@npm:11.0.2"
+"eslint-plugin-storybook@npm:^11.0.4":
+  version: 11.0.4
+  resolution: "eslint-plugin-storybook@npm:11.0.4"
   dependencies:
     "@typescript-eslint/types": "npm:^8.60.0"
     "@typescript-eslint/utils": "npm:^8.60.0"
   peerDependencies:
     eslint: ">=8"
-  checksum: 10/ae0d18b8af3d6e02bc66d029dade25b3d6bd97c82b439aad4e149c66bcdd2ab90fff00e823dee7ed1f12fa37152a2a2d5eef81955977357c8038d6e67266f2d8
+  checksum: 10/6a43acb549ddd1514d5aa2b581ad10ffe62ac98704ecc87d30de16f4ffd87c2ae0db9d72df5a77d4f6cb93cbbccc35b0ca5400fee918c3690e0fc54348bfd8c8
   languageName: node
   linkType: hard
 
@@ -12173,7 +12173,7 @@ __metadata:
     eslint: "npm:^9.39.5"
     eslint-plugin-react: "npm:^7.37.5"
     eslint-plugin-react-hooks: "npm:^7.1.1"
-    eslint-plugin-storybook: "npm:^11.0.2"
+    eslint-plugin-storybook: "npm:^11.0.4"
     extract-react-intl-messages: "npm:^5.0.0"
     gatsby: "npm:^5.16.1"
     gatsby-plugin-algolia: "npm:^1.0.3"
