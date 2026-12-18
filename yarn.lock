@@ -6023,14 +6023,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"algoliasearch-helper@npm:3.30.4":
-  version: 3.30.4
-  resolution: "algoliasearch-helper@npm:3.30.4"
+"algoliasearch-helper@npm:3.31.0":
+  version: 3.31.0
+  resolution: "algoliasearch-helper@npm:3.31.0"
   dependencies:
     "@algolia/events": "npm:^4.0.1"
   peerDependencies:
     algoliasearch: ">= 3.1 < 6"
-  checksum: 10/0a965e8a7198f88d17babff1dafe83d3182436c547caa858713420d5f432a440eea1c1acfeb65b9180ae348f4787e7c8acb854620f17f807c4c0215195cc9c22
+  checksum: 10/7ca9e89f1977874917610be00e6e1c4be37daf0bbdb2b42eabe837d2fe60fa4e9c6a5ba407c5a9ad380390712f1e9213d4cd20c662e39cd7f19adf91283cfed1
   languageName: node
   linkType: hard
 
@@ -12186,7 +12186,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-bootstrap: "npm:^2.10.10"
     react-dom: "npm:^19.3.1"
-    react-instantsearch: "npm:^7.56.0"
+    react-instantsearch: "npm:^7.57.0"
     react-intl: "npm:^12.2.3"
     react-refresh: "npm:^0.19.0"
     react-schemaorg: "npm:^2.0.1"
@@ -12689,18 +12689,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"instantsearch-ui-components@npm:0.47.0":
-  version: 0.47.0
-  resolution: "instantsearch-ui-components@npm:0.47.0"
+"instantsearch-ui-components@npm:0.48.0":
+  version: 0.48.0
+  resolution: "instantsearch-ui-components@npm:0.48.0"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-  checksum: 10/2602d4472c5c097bbafe3076136bcdda33c8a52f1201a1685a96245c02ec76f9ded3d6ff016cc750259c1e0468c3698bd7259f5455742140ef9db08ac1bc355d
+  checksum: 10/005acbea6c04e359c1d0f17ebdef5275883f95df7f332f29688abbc5011e7e36097bd5dc2c9d0acf3a1d9b363c38ea38754feaddbf4710cb5336947526335e9f
   languageName: node
   linkType: hard
 
-"instantsearch.js@npm:4.124.0":
-  version: 4.124.0
-  resolution: "instantsearch.js@npm:4.124.0"
+"instantsearch.js@npm:4.125.0":
+  version: 4.125.0
+  resolution: "instantsearch.js@npm:4.125.0"
   dependencies:
     "@algolia/events": "npm:^4.0.1"
     "@swc/helpers": "npm:0.5.18"
@@ -12708,17 +12708,17 @@ __metadata:
     "@types/google.maps": "npm:^3.55.12"
     "@types/hogan.js": "npm:^3.0.0"
     "@types/qs": "npm:^6.5.3"
-    algoliasearch-helper: "npm:3.30.4"
+    algoliasearch-helper: "npm:3.31.0"
     hogan.js: "npm:^3.0.2"
     htm: "npm:^3.0.0"
-    instantsearch-ui-components: "npm:0.47.0"
+    instantsearch-ui-components: "npm:0.48.0"
     preact: "npm:^10.10.0"
     qs: "npm:^6.5.1"
     react: "npm:>= 0.14.0"
     search-insights: "npm:^2.17.2"
   peerDependencies:
     algoliasearch: ">= 3.1 < 6"
-  checksum: 10/882d0d80deefa1cd0866b1eb8c169b5769c6506da7f64bc0365a60d9affeead81d7d4007bcb45f108aaac9cea7111c73a93134310d382eabc11e90d71e287534
+  checksum: 10/b74330dd45e2213a08e0bd8171ce79d727991c407e1cf012142707905c2bf178b5d9118cfa182cd9ed0c73c5330f92539f929810799db3eb886a5dbd200ee7e5
   languageName: node
   linkType: hard
 
@@ -17460,34 +17460,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-instantsearch-core@npm:7.56.0":
-  version: 7.56.0
-  resolution: "react-instantsearch-core@npm:7.56.0"
+"react-instantsearch-core@npm:7.57.0":
+  version: 7.57.0
+  resolution: "react-instantsearch-core@npm:7.57.0"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-    algoliasearch-helper: "npm:3.30.4"
-    instantsearch.js: "npm:4.124.0"
+    algoliasearch-helper: "npm:3.31.0"
+    instantsearch.js: "npm:4.125.0"
     use-sync-external-store: "npm:^1.0.0"
   peerDependencies:
     algoliasearch: ">= 3.1 < 6"
     react: ">= 16.8.0 < 20"
-  checksum: 10/9b770426fcb5f5bf1756da0c4df10d1bcdb7daa9934bc3d67325984cb77cbb9f60d3afe6d376f7dd18ac00170cd8ad95fc513be4ce0d039a0aaf6f00bb5e239a
+  checksum: 10/2d5cf211a687a061f205039de89e88c2090b87ae5aab45e56642a526ff1745b1e44ca895eea5705a8b68b2eda4450378eb221c8548974c97ea877966aa20c0cd
   languageName: node
   linkType: hard
 
-"react-instantsearch@npm:^7.56.0":
-  version: 7.56.0
-  resolution: "react-instantsearch@npm:7.56.0"
+"react-instantsearch@npm:^7.57.0":
+  version: 7.57.0
+  resolution: "react-instantsearch@npm:7.57.0"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-    instantsearch-ui-components: "npm:0.47.0"
-    instantsearch.js: "npm:4.124.0"
-    react-instantsearch-core: "npm:7.56.0"
+    instantsearch-ui-components: "npm:0.48.0"
+    instantsearch.js: "npm:4.125.0"
+    react-instantsearch-core: "npm:7.57.0"
   peerDependencies:
     algoliasearch: ">= 3.1 < 6"
     react: ">= 16.8.0 < 20"
     react-dom: ">= 16.8.0 < 20"
-  checksum: 10/f367f1bebde73955fb9c9afe7a03e68885e4f9955f4c4e4e39990dbdf825053df51432e50dfa901308bbc90c28e97914e88889a4c0307e962029279f586eb19a
+  checksum: 10/07d1ca6d4b2f9136cd65cf571dc987caf3b6d08236ba8d0a54f1a2ff5d55ea63a9c107c86420f14bc66c75e7b0b96ba0a74d46ec00954ef87ce04153600237f8
   languageName: node
   linkType: hard
 
