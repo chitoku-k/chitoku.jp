@@ -2427,14 +2427,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@formatjs/intl@npm:6.2.2":
-  version: 6.2.2
-  resolution: "@formatjs/intl@npm:6.2.2"
+"@formatjs/intl@npm:6.2.3":
+  version: 6.2.3
+  resolution: "@formatjs/intl@npm:6.2.3"
   dependencies:
     "@formatjs/fast-memoize": "npm:3.1.8"
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
-    intl-messageformat: "npm:12.2.2"
-  checksum: 10/bf003eeadbfc2d636194733377684ba9c77fd922668e66b682d82f35e3ea66d12d785ed24704b5877623a17a25a3dbf8f01ee16188999862d9470f00ea1eb05f
+    intl-messageformat: "npm:13.0.0"
+  checksum: 10/8b6931573d919f6ef2d44e6ff0ebc7978c3149dc5652b6290c6a5de1690e9bd403f7e75239d111926c05b23cd05e48093c1e91a8dde0b64feb6cd2d25c869c4e
   languageName: node
   linkType: hard
 
@@ -12137,7 +12137,7 @@ __metadata:
     react-bootstrap: "npm:^2.10.10"
     react-dom: "npm:^19.3.1"
     react-instantsearch: "npm:^8.0.1"
-    react-intl: "npm:^12.2.4"
+    react-intl: "npm:^13.0.0"
     react-refresh: "npm:^0.19.0"
     react-schemaorg: "npm:^2.0.1"
     react-turnstile: "npm:^1.1.5"
@@ -12653,13 +12653,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"intl-messageformat@npm:12.2.2":
-  version: 12.2.2
-  resolution: "intl-messageformat@npm:12.2.2"
+"intl-messageformat@npm:13.0.0":
+  version: 13.0.0
+  resolution: "intl-messageformat@npm:13.0.0"
   dependencies:
     "@formatjs/fast-memoize": "npm:3.1.8"
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
-  checksum: 10/0652217f8fe19b5901862e052910914209466c2ca2cb5b006eeeb949a89308303ac120062736d18c5c7f4d5393086bda08803f24516443eafc42231304182691
+  checksum: 10/52d0de7928b2c34244636d5bc2fd14f0237b2da50fc2f7d84e2e7ba917f76152687acc8db270429f1592cdaee181f4ade2f9b3964c52fe5fa6b46eaaf02d6c14
   languageName: node
   linkType: hard
 
@@ -17310,17 +17310,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-intl@npm:^12.2.4":
-  version: 12.2.4
-  resolution: "react-intl@npm:12.2.4"
+"react-intl@npm:^13.0.0":
+  version: 13.0.0
+  resolution: "react-intl@npm:13.0.0"
   dependencies:
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
-    "@formatjs/intl": "npm:6.2.2"
-    intl-messageformat: "npm:12.2.2"
+    "@formatjs/intl": "npm:6.2.3"
+    intl-messageformat: "npm:13.0.0"
   peerDependencies:
     "@types/react": ">=18.0.0"
     react: ">=18.0.0"
-  checksum: 10/106a629354fb0aa985a77702c7c485de09d90950b67ee923b8aee4043109fc676f4be90404d72e1c6e7246844a22bf17004c38be942dfb06a748af1461ea7c1a
+  checksum: 10/15b4f8bfa945be96bd1726df023039466fa4942bc1a3667caf34ba6df529164f8250ad7b52a4f81b3a3b056a850642b1867540932509fb61c14c0439425d7942
   languageName: node
   linkType: hard
 
