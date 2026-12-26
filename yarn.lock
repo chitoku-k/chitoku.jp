@@ -5996,12 +5996,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"algoliasearch-helper@npm:4.0.0":
-  version: 4.0.0
-  resolution: "algoliasearch-helper@npm:4.0.0"
+"algoliasearch-helper@npm:4.0.1":
+  version: 4.0.1
+  resolution: "algoliasearch-helper@npm:4.0.1"
   peerDependencies:
     algoliasearch: ">= 4 < 6"
-  checksum: 10/9c251341409aa27dc0de13b7b0ac2ee61fee42840b6342e609251a6c61a0d520b73b1b567b5924f3f22354f8c31197017d2aae81e823722a64ce8b47b47c1116
+  checksum: 10/25931e3fcbfb8b5cea2a5382292da56a1faad661a06cfd89ecf9ab2da9cd4f31bd19e79370d1c31c34df90570ca8abc9493227aa26961ef0c4d7f79f2cde4023
   languageName: node
   linkType: hard
 
@@ -12126,7 +12126,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-bootstrap: "npm:^2.10.10"
     react-dom: "npm:^19.3.1"
-    react-instantsearch: "npm:^8.0.0"
+    react-instantsearch: "npm:^8.0.1"
     react-intl: "npm:^12.2.3"
     react-refresh: "npm:^0.19.0"
     react-schemaorg: "npm:^2.0.1"
@@ -12591,25 +12591,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"instantsearch-core@npm:1.0.0":
-  version: 1.0.0
-  resolution: "instantsearch-core@npm:1.0.0"
+"instantsearch-core@npm:1.0.1":
+  version: 1.0.1
+  resolution: "instantsearch-core@npm:1.0.1"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
     "@types/dom-speech-recognition": "npm:^0.0.1"
-    algoliasearch-helper: "npm:4.0.0"
+    algoliasearch-helper: "npm:4.0.1"
     search-insights: "npm:^2.17.2"
-  checksum: 10/5dcdfa56690562988b2a7642a763ca9b7ed75627cd48a695a3a831e0156697dac5f5250658772e3dd8769db07d439e64122c61a14c23ebc7b2b9c187f3ea03d5
+  checksum: 10/d14426f89d125d05d81d5ab289131292579aa98ebdfc9d621a71ea0aab8c485de6a36f6926d39f1ef40da838f9f9759e5ad59cc4d231cfc75ea05d7316a3df9a
   languageName: node
   linkType: hard
 
-"instantsearch-ui-components@npm:1.0.0":
-  version: 1.0.0
-  resolution: "instantsearch-ui-components@npm:1.0.0"
+"instantsearch-ui-components@npm:1.0.1":
+  version: 1.0.1
+  resolution: "instantsearch-ui-components@npm:1.0.1"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-    instantsearch-core: "npm:1.0.0"
-  checksum: 10/2a189cf3d7de1ed01145f6b8fe99c36db364c5cffa50edd7e19905126e021ea2ada3d8d6b26ea168cdfece61d2a935853799767afd868feff1d8c90f46a7b0f9
+    instantsearch-core: "npm:1.0.1"
+  checksum: 10/e4586f38c1fcbbcb83c79528723eb70fa0b739df884673a634c46a0403e67ccd042836a7f0c516ecfcf3b1d3051ca432d8187ac6513a4b26ee0fee34440b272a
   languageName: node
   linkType: hard
 
@@ -17223,34 +17223,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-instantsearch-core@npm:8.0.0":
-  version: 8.0.0
-  resolution: "react-instantsearch-core@npm:8.0.0"
+"react-instantsearch-core@npm:8.0.1":
+  version: 8.0.1
+  resolution: "react-instantsearch-core@npm:8.0.1"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-    algoliasearch-helper: "npm:4.0.0"
-    instantsearch-core: "npm:1.0.0"
+    algoliasearch-helper: "npm:4.0.1"
+    instantsearch-core: "npm:1.0.1"
     use-sync-external-store: "npm:^1.0.0"
   peerDependencies:
     algoliasearch: ">= 4 < 6"
     react: ">= 16.8.0 < 20"
-  checksum: 10/d8a07aa362534df2ee1d8e6622ee8dd41190d7781a731366f9a62b987410d6d3e98371834abe83fcb09aa1d3d5a23474fd84d006e858b842915db9f3089de5e8
+  checksum: 10/b392485c3a8e4bdd3aa6da7e15a316c4d67b4712d39642c1c829803b8f5741c38f9f9f3b4881c8a205a5c4175a5075fbd31cce95a506f5fe7bf32d92e97bd131
   languageName: node
   linkType: hard
 
-"react-instantsearch@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "react-instantsearch@npm:8.0.0"
+"react-instantsearch@npm:^8.0.1":
+  version: 8.0.1
+  resolution: "react-instantsearch@npm:8.0.1"
   dependencies:
     "@swc/helpers": "npm:0.5.18"
-    instantsearch-core: "npm:1.0.0"
-    instantsearch-ui-components: "npm:1.0.0"
-    react-instantsearch-core: "npm:8.0.0"
+    instantsearch-core: "npm:1.0.1"
+    instantsearch-ui-components: "npm:1.0.1"
+    react-instantsearch-core: "npm:8.0.1"
   peerDependencies:
     algoliasearch: ">= 4 < 6"
     react: ">= 16.8.0 < 20"
     react-dom: ">= 16.8.0 < 20"
-  checksum: 10/c2f4f39ee5bb3d430784511884288fbae4219f961af6d25ea561979cb45678f2ea6a4b3d3fc22cd6faa08de6ff1b0d29acc914094ee6152b7a96aee2c1b22f64
+  checksum: 10/cb6c14514d6f9517bd1746580bb8459fce4d64a002076233e7054cc46670c79086e6049782e64b77aff3b0292549501fc11aa169d4e2aca3add49411fe211e74
   languageName: node
   linkType: hard
 
