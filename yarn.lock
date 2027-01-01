@@ -12159,7 +12159,7 @@ __metadata:
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.77.0"
     typescript-plugin-css-modules: "npm:^5.3.1"
-    unified: "npm:^11.0.5"
+    unified: "npm:^11.0.6"
     webpack: "npm:^5.114.4"
     yaml-flat-loader: "npm:^1.0.2"
   dependenciesMeta:
@@ -20533,7 +20533,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unified@npm:^11.0.0, unified@npm:^11.0.5":
+"unified@npm:^11.0.0":
   version: 11.0.5
   resolution: "unified@npm:11.0.5"
   dependencies:
@@ -20545,6 +20545,21 @@ __metadata:
     trough: "npm:^2.0.0"
     vfile: "npm:^6.0.0"
   checksum: 10/d9e6e88900a075f391b6bbf06f34062d41fa6257798110d1647753cfc2c6a6e2c1d016434e8ee35706c50485f9fb9ae4707a6a4790bd8dc461ec7e7315ed908b
+  languageName: node
+  linkType: hard
+
+"unified@npm:^11.0.6":
+  version: 11.0.6
+  resolution: "unified@npm:11.0.6"
+  dependencies:
+    "@types/unist": "npm:^3.0.0"
+    bail: "npm:^2.0.0"
+    devlop: "npm:^1.0.0"
+    extend: "npm:^3.0.0"
+    is-plain-obj: "npm:^4.0.0"
+    trough: "npm:^2.0.0"
+    vfile: "npm:^6.0.0"
+  checksum: 10/8038059a3f8a726987b9fe312176703890331fb6bae76c797ff3ec2341ae0eb4a8ef8e17bb2a426d6f6abde0ce2eebf177766c57e2f0fbee1d4b77c4adc92791
   languageName: node
   linkType: hard
 
