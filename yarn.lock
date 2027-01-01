@@ -1989,7 +1989,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-syntax-patches-for-csstree@npm:^1.1.17":
+"@csstools/css-syntax-patches-for-csstree@npm:^1.1.16, @csstools/css-syntax-patches-for-csstree@npm:^1.1.17":
   version: 1.1.17
   resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.17"
   peerDependencies:
@@ -12153,7 +12153,7 @@ __metadata:
     stylelint-config-recess-order: "npm:^7.10.2"
     stylelint-config-standard-scss: "npm:^18.0.0"
     stylelint-order: "npm:^9.0.0"
-    stylelint-scss: "npm:^7.5.0"
+    stylelint-scss: "npm:^7.6.1"
     tsconfig-paths-webpack-plugin: "npm:^4.2.0"
     turnstile-types: "npm:^1.2.3"
     typescript: "npm:^6.0.3"
@@ -19533,6 +19533,27 @@ __metadata:
   peerDependencies:
     stylelint: ^16.8.2 || ^17.0.0 || ^18.0.0
   checksum: 10/e9f2e806fba3155b110457b2bc0bc156b916f798f8ba5bcf1f899af83032c4b65f5281e5cd55a1b7dfc95bd2038b3107e2cfcd77b0a718505b2dcd302c4a3485
+  languageName: node
+  linkType: hard
+
+"stylelint-scss@npm:^7.6.1":
+  version: 7.6.1
+  resolution: "stylelint-scss@npm:7.6.1"
+  dependencies:
+    "@csstools/css-calc": "npm:^3.4.3"
+    "@csstools/css-parser-algorithms": "npm:^4.0.0"
+    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.16"
+    "@csstools/css-tokenizer": "npm:^4.0.0"
+    css-tree: "npm:^3.2.1"
+    is-plain-object: "npm:^5.1.0"
+    known-css-properties: "npm:^0.37.0"
+    postcss-media-query-parser: "npm:^0.2.3"
+    postcss-resolve-nested-selector: "npm:^0.1.7"
+    postcss-selector-parser: "npm:^7.2.1"
+    postcss-value-parser: "npm:^4.2.0"
+  peerDependencies:
+    stylelint: ^16.8.2 || ^17.0.0 || ^18.0.0
+  checksum: 10/1df00dd24f6e4c8481bfeede3498a310fb5949216f270b47b067fbe90f6ac83d3007ed55ef849be3fedb68a7351417c83afb9ee8872ea4dac5e798ace9a41bb8
   languageName: node
   linkType: hard
 
