@@ -4561,9 +4561,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@stylistic/eslint-plugin@npm:^6.1.1":
-  version: 6.1.1
-  resolution: "@stylistic/eslint-plugin@npm:6.1.1"
+"@stylistic/eslint-plugin@npm:^6.1.2":
+  version: 6.1.2
+  resolution: "@stylistic/eslint-plugin@npm:6.1.2"
   dependencies:
     "@typescript-eslint/types": "npm:^8.74.0"
     "@typescript-eslint/visitor-keys": "npm:^8.74.0"
@@ -4577,7 +4577,7 @@ __metadata:
       optional: true
     oxlint:
       optional: true
-  checksum: 10/ad493d3db71e58fb7157fd10e59f295bd60c34c74a7847b7bb30ae2cb9d974e2ef3935ac476ea9019317a1953c150df6b23e5f1a10915175e726fde3a792ea44
+  checksum: 10/70be2b9d5ca2e8d36cb121a0318304ebab283d599e6e4d97d61203bd838365f3c246e0e1d7b6c020e3bf2ae181eb0516ba324527193e3e7c66afb63d0ff76ece
   languageName: node
   linkType: hard
 
@@ -12085,7 +12085,7 @@ __metadata:
     "@storybook/addon-links": "npm:^11.1.0"
     "@storybook/addon-webpack5-compiler-babel": "npm:^4.0.1"
     "@storybook/react-webpack5": "npm:^11.1.0"
-    "@stylistic/eslint-plugin": "npm:^6.1.1"
+    "@stylistic/eslint-plugin": "npm:^6.1.2"
     "@svgr/webpack": "npm:^8.1.0"
     "@types/dotenv-safe": "npm:^9.1.0"
     "@types/gatsbyjs__reach-router": "npm:^2.0.5"
