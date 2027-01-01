@@ -24,7 +24,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'azure/setup-kubectl@v5.2.0'
         - 'chitoku-k/actions@master'
-        - 'nathanvaughn/actions-cloudflare-purge@v4.0.0'
+        - 'nathanvaughn/actions-cloudflare-purge@v5.0.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
@@ -83,9 +83,9 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'nathanvaughn/actions-cloudflare-purge@v4.0.0':
-        ref: 'v4.0.0'
-        commit: 'sha1-e893da8393033106c170b0b9de0918112cf04800'
+    'nathanvaughn/actions-cloudflare-purge@v5.0.0':
+        ref: 'v5.0.0'
+        commit: 'sha1-64718f131e0b898974030f41e3991b8718902470'
         owner_id: 8636459
         repo_id: 210984075
     'reviewdog/action-eslint@v1.37.0':
