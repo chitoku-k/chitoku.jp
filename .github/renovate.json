@@ -67,6 +67,7 @@
     },
     {
       "matchDepNames": [
+        "@gatsbyjs/reach-router",
         "babel-plugin-remove-graphql-queries",
         "babel-preset-gatsby",
         "gatsby",
