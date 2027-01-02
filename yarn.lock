@@ -2519,16 +2519,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gatsbyjs/reach-router@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "@gatsbyjs/reach-router@npm:2.0.1"
+"@gatsbyjs/reach-router@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "@gatsbyjs/reach-router@npm:2.0.2"
   dependencies:
     invariant: "npm:^2.2.4"
     prop-types: "npm:^15.8.1"
   peerDependencies:
     react: 18.x
     react-dom: 18.x
-  checksum: 10/a98757ef8580d53f45a43c01cb8ca0e8101fca107303726e8224dc909d414d02fe2f60427c84f7b0ff4f50b9095216ca662bad9d4f320a6dcbd1fd7ce1d8637a
+  checksum: 10/7d5929291247061532b76917101d9a1b13e060c4d605b8c66cbc2c0ef796a621bde1e67df719275912510ba390bc384e94ecfdcb3954ffca8beb7fbf74b4f1f2
   languageName: node
   linkType: hard
 
@@ -11219,21 +11219,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby-worker@npm:^2.16.1":
-  version: 2.16.1
-  resolution: "gatsby-worker@npm:2.16.1"
+"gatsby-worker@npm:^2.16.2":
+  version: 2.16.2
+  resolution: "gatsby-worker@npm:2.16.2"
   dependencies:
     "@babel/core": "npm:^7.20.12"
     "@babel/runtime": "npm:^7.20.13"
     fs-extra: "npm:^11.2.0"
     signal-exit: "npm:^3.0.7"
-  checksum: 10/e276dfb72c5240791211370e7dc7ab2892ba6711db7e418c2ab322636f21508dbc3159a8d7f4a6af0af7e03019b22c81f90162f4a4492d5b3e8b0ef5c3317d5c
+  checksum: 10/294b46170c607ed0f7c6f0b5a1cc9dda33b1459cef6f2c97c4b3be9a4e1823134d741bff32e18012c3cd3316cad747f92c7a5dfbd41f3fb1879873b2dcf78d12
   languageName: node
   linkType: hard
 
-"gatsby@npm:^5.16.2":
-  version: 5.16.2
-  resolution: "gatsby@npm:5.16.2"
+"gatsby@npm:^5.16.5":
+  version: 5.16.5
+  resolution: "gatsby@npm:5.16.5"
   dependencies:
     "@babel/code-frame": "npm:^7.18.6"
     "@babel/core": "npm:^7.20.12"
@@ -11245,7 +11245,7 @@ __metadata:
     "@babel/types": "npm:^7.20.7"
     "@builder.io/partytown": "npm:^0.7.5"
     "@expo/devcert": "npm:^1.2.0"
-    "@gatsbyjs/reach-router": "npm:^2.0.1"
+    "@gatsbyjs/reach-router": "npm:^2.0.2"
     "@gatsbyjs/webpack-hot-middleware": "npm:^2.25.3"
     "@graphql-codegen/add": "npm:^3.2.3"
     "@graphql-codegen/core": "npm:^2.6.8"
@@ -11329,7 +11329,7 @@ __metadata:
     gatsby-react-router-scroll: "npm:^6.16.1"
     gatsby-script: "npm:^2.16.1"
     gatsby-sharp: "npm:^1.16.1"
-    gatsby-worker: "npm:^2.16.1"
+    gatsby-worker: "npm:^2.16.2"
     glob: "npm:^7.2.3"
     globby: "npm:^11.1.0"
     got: "npm:^11.8.6"
@@ -11393,7 +11393,7 @@ __metadata:
     true-case-path: "npm:^2.2.1"
     type-of: "npm:^2.0.1"
     url-loader: "npm:^4.1.1"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^11.0.0"
     webpack: "npm:~5.98.0"
     webpack-dev-middleware: "npm:^5.3.4"
     webpack-merge: "npm:^5.9.0"
@@ -11409,7 +11409,7 @@ __metadata:
       optional: true
   bin:
     gatsby: cli.js
-  checksum: 10/d1ccacffd305bc0fde2f91f444af9ff5ada44c3556ed177677df1829062975ad1ec76d0e21c2991f17df879a5a37efde32e64c1ae955dc3a88fa5362ec3ad7cc
+  checksum: 10/cdc3e34b5380e6109bd643a6f0a0c1ac6b09d09c1a17678d57498c9d469e86f9bc9cd24d5b63e881f6e0cfd146559146b1e41421bd1135f283457441ffc6e73c
   languageName: node
   linkType: hard
 
@@ -12089,7 +12089,7 @@ __metadata:
     "@fortawesome/free-regular-svg-icons": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
     "@fortawesome/react-fontawesome": "npm:^3.5.0"
-    "@gatsbyjs/reach-router": "npm:^2.0.1"
+    "@gatsbyjs/reach-router": "npm:^2.0.2"
     "@storybook/addon-links": "npm:^11.1.2"
     "@storybook/addon-webpack5-compiler-babel": "npm:^4.0.1"
     "@storybook/react-webpack5": "npm:^11.1.2"
@@ -12116,7 +12116,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:^7.1.1"
     eslint-plugin-storybook: "npm:^11.1.2"
     extract-react-intl-messages: "npm:^5.0.0"
-    gatsby: "npm:^5.16.2"
+    gatsby: "npm:^5.16.5"
     gatsby-plugin-algolia: "npm:^1.0.3"
     gatsby-plugin-google-gtag: "npm:^5.16.1"
     gatsby-plugin-minify-html: "npm:^1.0.4"
@@ -20931,12 +20931,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uuid@npm:^8.3.2":
-  version: 8.3.2
-  resolution: "uuid@npm:8.3.2"
+"uuid@npm:^11.0.0":
+  version: 11.1.1
+  resolution: "uuid@npm:11.1.1"
   bin:
-    uuid: dist/bin/uuid
-  checksum: 10/9a5f7aa1d6f56dd1e8d5f2478f855f25c645e64e26e347a98e98d95781d5ed20062d6cca2eecb58ba7c84bc3910be95c0451ef4161906abaab44f9cb68ffbdd1
+    uuid: dist/esm/bin/uuid
+  checksum: 10/16411d3dc12a08d6691616c09a75e66a7f900ba1beef6628a76fe0602f82fae2ee537b564d0b7bc95c24f58d059ca9b58c75a1e806118efb50e17822ff00ddd2
   languageName: node
   linkType: hard
 
