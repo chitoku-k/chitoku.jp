@@ -2532,6 +2532,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@gatsbyjs/reach-router@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "@gatsbyjs/reach-router@npm:2.0.2"
+  dependencies:
+    invariant: "npm:^2.2.4"
+    prop-types: "npm:^15.8.1"
+  peerDependencies:
+    react: 18.x
+    react-dom: 18.x
+  checksum: 10/7d5929291247061532b76917101d9a1b13e060c4d605b8c66cbc2c0ef796a621bde1e67df719275912510ba390bc384e94ecfdcb3954ffca8beb7fbf74b4f1f2
+  languageName: node
+  linkType: hard
+
 "@gatsbyjs/webpack-hot-middleware@npm:^2.25.3":
   version: 2.25.3
   resolution: "@gatsbyjs/webpack-hot-middleware@npm:2.25.3"
@@ -12089,7 +12102,7 @@ __metadata:
     "@fortawesome/free-regular-svg-icons": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
     "@fortawesome/react-fontawesome": "npm:^3.5.0"
-    "@gatsbyjs/reach-router": "npm:^2.0.1"
+    "@gatsbyjs/reach-router": "npm:^2.0.2"
     "@storybook/addon-links": "npm:^11.1.2"
     "@storybook/addon-webpack5-compiler-babel": "npm:^4.0.1"
     "@storybook/react-webpack5": "npm:^11.1.2"
